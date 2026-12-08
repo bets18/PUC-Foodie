@@ -1,6 +1,14 @@
 # PUC Foodie
 
-Tela de login e cadastro de um app para o restaurante da PUC-Rio. Aqui está só o front-end, feito em React, com Tailwind no visual, ícones do Lucide e login pelo Firebase Authentication.
+A ideia é um app tipo um iFood da PUC-Rio: um lugar para ver os cardápios e os preços dos restaurantes do campus. Por enquanto está pronta a primeira parte, a entrada no app.
+
+## O que já funciona
+
+- login e cadastro com email e senha pelo Firebase Authentication
+- dois tipos de cadastro: cliente (nome, email, telefone e data de nascimento) e restaurante (CNPJ, endereço, CEP, alvará e licença sanitária)
+- máscaras e validação nos campos, como telefone e data
+
+Feito em React, com Tailwind no visual e ícones do Lucide.
 
 ## Como rodar
 
@@ -15,6 +23,6 @@ Antes, crie um projeto no [Firebase](https://console.firebase.google.com), ative
 
 ## Arquivos principais
 
-- `src/App.js`: formulário de login e cadastro
+- `src/App.js`: telas de login e dos dois cadastros
 - `src/firebase.js`: configuração do Firebase
 - `src/App.css`: estilos
